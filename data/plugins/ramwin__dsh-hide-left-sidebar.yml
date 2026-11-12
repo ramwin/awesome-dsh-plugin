@@ -1,0 +1,6 @@
+url: https://github.com/ramwin/dsh-hide-left-sidebar
+name: ramwin/dsh-hide-left-sidebar
+category: ui
+description:
+  en: 'Hides the DSH Web left sidebar completely on load — the host collapsed state normally keeps a 56px icon rail, and this plugin zeroes that grid track out too — then puts one show-sidebar button in the conversation header and an edge handle on pages without a header. Expanding still goes through the host sidebar button and Ctrl+Alt+B.'
+  zh: '打开 DSH Web 时左侧边栏即完全收起：宿主收起态原本保留的 56px 图标竖栏也被压成 0px，只留会话页左上角一个「显示侧边栏」按钮，没有会话头部的面板页则在左边缘给一个抽屉把手；展开仍走宿主自身按钮与 Ctrl+Alt+B。'
