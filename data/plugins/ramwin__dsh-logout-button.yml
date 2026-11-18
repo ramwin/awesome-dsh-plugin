@@ -1,0 +1,6 @@
+url: https://github.com/ramwin/dsh-logout-button
+name: ramwin/dsh-logout-button
+category: security
+description:
+  en: "Adds a logout button to DSH Web that clears the HttpOnly login cookies server-side, so the next page load returns to the 401 gate."
+  zh: "给 DSH Web 加一个退出登录入口：由服务端清掉 HttpOnly 登录 cookie，刷新后回到 401 登录门。"
